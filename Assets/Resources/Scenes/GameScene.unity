@@ -336,6 +336,7 @@ GameObject:
   - component: {fileID: 290836359}
   - component: {fileID: 290836358}
   - component: {fileID: 290836357}
+  - component: {fileID: 290836360}
   m_Layer: 5
   m_Name: 1_Rock Button
   m_TagString: Untagged
@@ -406,7 +407,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 514803492}
+      - m_Target: {fileID: 290836360}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: OnButtonClick
         m_Mode: 2
@@ -456,6 +457,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 290836355}
   m_CullTransparentMesh: 1
+--- !u!114 &290836360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 290836355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5caa72ce2c621dc43bf6236e0d66c0e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  ImgYou: {fileID: 0}
+  ImgCom: {fileID: 0}
+  TxtYou: {fileID: 0}
+  TxtCom: {fileID: 0}
+  TxtResult: {fileID: 0}
+  cntYou: 0
+  cntCom: 0
 --- !u!1 &423117334
 GameObject:
   m_ObjectHideFlags: 0
@@ -577,11 +597,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5caa72ce2c621dc43bf6236e0d66c0e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  ImgYou: {fileID: 0}
-  ImgCom: {fileID: 0}
-  TxtYou: {fileID: 0}
-  TxtCom: {fileID: 0}
-  TxtResult: {fileID: 0}
+  ImgYou: {fileID: 1827484815}
+  ImgCom: {fileID: 643984863}
+  TxtYou: {fileID: 589205219}
+  TxtCom: {fileID: 1824179410}
+  TxtResult: {fileID: 166903822}
   cntYou: 0
   cntCom: 0
 --- !u!1 &541394534
@@ -1362,6 +1382,7 @@ GameObject:
   - component: {fileID: 1364833643}
   - component: {fileID: 1364833642}
   - component: {fileID: 1364833641}
+  - component: {fileID: 1364833644}
   m_Layer: 5
   m_Name: 3_Scissors Button
   m_TagString: Untagged
@@ -1432,7 +1453,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 514803492}
+      - m_Target: {fileID: 1364833644}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: OnButtonClick
         m_Mode: 2
@@ -1482,6 +1503,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1364833639}
   m_CullTransparentMesh: 1
+--- !u!114 &1364833644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364833639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5caa72ce2c621dc43bf6236e0d66c0e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  ImgYou: {fileID: 0}
+  ImgCom: {fileID: 0}
+  TxtYou: {fileID: 0}
+  TxtCom: {fileID: 0}
+  TxtResult: {fileID: 0}
+  cntYou: 0
+  cntCom: 0
 --- !u!1 &1491919141
 GameObject:
   m_ObjectHideFlags: 0
@@ -1864,6 +1904,7 @@ GameObject:
   - component: {fileID: 1973884107}
   - component: {fileID: 1973884106}
   - component: {fileID: 1973884105}
+  - component: {fileID: 1973884108}
   m_Layer: 5
   m_Name: 2_Paper Button
   m_TagString: Untagged
@@ -1934,7 +1975,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 514803492}
+      - m_Target: {fileID: 1973884108}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: OnButtonClick
         m_Mode: 2
@@ -1984,6 +2025,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1973884103}
   m_CullTransparentMesh: 1
+--- !u!114 &1973884108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1973884103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5caa72ce2c621dc43bf6236e0d66c0e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  ImgYou: {fileID: 0}
+  ImgCom: {fileID: 0}
+  TxtYou: {fileID: 0}
+  TxtCom: {fileID: 0}
+  TxtResult: {fileID: 0}
+  cntYou: 0
+  cntCom: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

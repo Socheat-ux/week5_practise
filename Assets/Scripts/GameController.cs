@@ -18,6 +18,7 @@ public class GameController : MonoBehaviour
 
     int cntYou = 0;     // number you win
     int cntCom = 0;     // number computer win
+    bool isGameOver = false; 
 
 
     private void InitGame()
@@ -58,6 +59,8 @@ public class GameController : MonoBehaviour
     // Pass the button itself as the GameObject parameter.
     public void OnButtonClick(GameObject buttonObject)
     {
+        if (isGameOver) return;
+        
         Debug.Log(buttonObject.name + " clicked ");
 
         // TODO (slide 34): get the number from the first character of the button name
@@ -116,5 +119,20 @@ public class GameController : MonoBehaviour
         TxtYou.text = cntYou.ToString();
 
         TxtCom.text = cntCom.ToString();
+
+        if (cntYou >= 3 || cntCom >= 3)
+        {
+            isGameOver = true;
+            GameData.YouScore = cntYou;
+            GameData.ComScore = cntCom;
+            GameData.Result = cntYou >= 3 ? "You Win!" : "Computer Wins!";
+            StartCoroutine(GoToGameOver());
+        }
+    }
+
+    IEnumerator GoToGameOver()
+    {
+        yield return new WaitForSeconds(1.5f);
+        UnityEngine.SceneManagement.SceneManager.LoadScene("GameOverScene");
     }
 }

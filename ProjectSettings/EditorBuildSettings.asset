@@ -6,7 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/GameScene.unity
+    path: Assets/Resources/Scenes/MenuScene.unity
+    guid: 1ac16d14f00c7614a9802169bd92c3de
+  - enabled: 1
+    path: Assets/Resources/Scenes/GameScene.unity
     guid: 00fc17607959442c599e6729a6624953
+  - enabled: 1
+    path: Assets/Resources/Scenes/GameOverScene.unity
+    guid: 932cf0abb45e37b46a94a16587559230
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

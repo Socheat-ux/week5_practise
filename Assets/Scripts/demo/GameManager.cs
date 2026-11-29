@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections.Generic;
 using TMPro;
+using System.Collections;
 
 // =====================================================================
 //  ROCK - PAPER - SCISSORS  |  Lab Exercise
@@ -29,6 +30,7 @@ public class GameManager: MonoBehaviour
     public int cntYou = 0;
     public int cntCom = 0;
 
+    bool isGameOver = false;
 
     // STEP 2 - Find UI objects
     // TODO: Find each UI object by name, then set the result text to "Select the button below".
@@ -86,6 +88,7 @@ public class GameManager: MonoBehaviour
     //   A button named "Paper" would crash: int.Parse("P") is not a number.
     public void OnButtonClick(GameObject buttonObject)
     {
+        if(isGameOver) return;
         Debug.Log(buttonObject.name + " clicked.");
         int yourResult = int.Parse(buttonObject.name.Substring(0, 1));
         CheckResult(yourResult);
@@ -175,10 +178,22 @@ public class GameManager: MonoBehaviour
 
         TxtYou.text = cntYou.ToString();
         TxtCom.text = cntCom.ToString();
+
+        if (cntYou >= 3 || cntCom >= 3)
+        {
+            isGameOver = true;
+            GameData.YouScore = cntYou;
+            GameData.ComScore = cntCom;
+            GameData.Result = cntYou >= 3 ? "You Win!" : "Computer Wins!";
+            StartCoroutine(GoToGameOver());
+        }
+
     }
 
+    IEnumerator GoToGameOver()
+    {
+        yield return new WaitForSeconds(1.5f);
+        UnityEngine.SceneManagement.SceneManager.LoadScene("GameOverScene");
+    }
 
-    // STEP 8 - Test
-    // TODO: Play 20 rounds and check images, result text, and scores are all correct.
-    // HINT: A Draw should not change either score.
 }
