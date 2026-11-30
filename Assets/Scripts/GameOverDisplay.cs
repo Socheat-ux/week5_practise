@@ -7,6 +7,6 @@ public class GameOverDisplay : MonoBehaviour
 
     void Start()
     {
-        resultText.text = GameData.Result + "\n" + GameData.YouScore + " - " + GameData.ComScore;
+        resultText.text = GameData.Result + "\n\n" + GameData.YouScore + "   :   " + GameData.ComScore;
     }
 }
