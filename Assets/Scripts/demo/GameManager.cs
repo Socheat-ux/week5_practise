@@ -31,6 +31,7 @@ public class GameManager: MonoBehaviour
     public int cntCom = 0;
 
     bool isGameOver = false;
+    public Button[] choiceButtons;
 
     // STEP 2 - Find UI objects
     // TODO: Find each UI object by name, then set the result text to "Select the button below".
@@ -40,8 +41,10 @@ public class GameManager: MonoBehaviour
         ImgYou = GameObject.Find("ImgYou").GetComponent<Image>();
         ImgCom = GameObject.Find("ImgCom").GetComponent<Image>();
         
-        TxtYou = GameObject.Find("TxtYou").GetComponent<TMP_Text>();
-        TxtCom = GameObject.Find("TxtCom").GetComponent<TMP_Text>();
+        TxtYou = GameObject.Find("TxtYouScore").GetComponent<TMP_Text>();
+        TxtCom = GameObject.Find("TxtComScore").GetComponent<TMP_Text>();
+        TxtYou.text = "0";
+        TxtCom.text = "0";
 
         TxtResult = GameObject.Find("TxtResult").GetComponent<TMP_Text>();
         TxtResult.text = "Select the button below";
@@ -181,6 +184,9 @@ public class GameManager: MonoBehaviour
 
         if (cntYou >= 3 || cntCom >= 3)
         {
+             foreach (Button b in choiceButtons)
+                b.interactable = false;
+
             isGameOver = true;
             GameData.YouScore = cntYou;
             GameData.ComScore = cntCom;
@@ -192,7 +198,7 @@ public class GameManager: MonoBehaviour
 
     IEnumerator GoToGameOver()
     {
-        yield return new WaitForSeconds(1.5f);
+        yield return new WaitForSeconds(0.2f);
         UnityEngine.SceneManagement.SceneManager.LoadScene("GameOverScene");
     }
 
